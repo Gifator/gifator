@@ -1,0 +1,60 @@
+name: Report a bug
+description: Something in Gifator isn't working as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us fix this. **This issue will be public**, so please leave out licence keys, order details and anything private. For payment or licence problems, email support@taroo.in.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what went wrong and what you expected instead. Include the exact error message if you saw one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Record an area of the screen
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Gifator?
+      options:
+        - Recording
+        - Editing and annotations
+        - Privacy blur
+        - Zoom
+        - Exporting
+        - Opening or importing files
+        - Settings or plans
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Gifator version
+      description: Shown in About Gifator, in the app's menu bar menu.
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Shown in Apple menu › About This Mac.
+      placeholder: "For example: 15.2"
+    validations:
+      required: true
+  - type: textarea
+    id: extras
+    attributes:
+      label: Screenshots or recordings
+      description: Drag files here if they help. Check that they show nothing private.
