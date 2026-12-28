@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Licence, payment or refund
-    url: https://www.taroo.in/gifator/support/
-    about: Issues are public, so please email support@taroo.in about these.
+    url: https://gifator.com/support/
+    about: Issues are public, so please email support@gifator.com about these.
   - name: How do I use Gifator?
-    url: https://www.taroo.in/gifator/docs/
+    url: https://gifator.com/docs/
     about: Read the guides for recording, editing, privacy blur and exporting.

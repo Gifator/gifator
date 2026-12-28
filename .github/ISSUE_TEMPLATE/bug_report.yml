@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping us fix this. **This issue will be public**, so please leave out licence keys, order details and anything private. For payment or licence problems, email support@taroo.in.
+        Thanks for helping us fix this. **This issue will be public**, so please leave out licence keys, order details and anything private. For payment or licence problems, email support@gifator.com.
   - type: textarea
     id: what-happened
     attributes:
